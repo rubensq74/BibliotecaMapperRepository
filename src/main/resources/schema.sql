@@ -1,0 +1,9 @@
+CREATE TABLE libro (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    isbn VARCHAR(255) NOT NULL,
+    titulo VARCHAR(255) NOT NULL,
+    autor VARCHAR(255) NOT NULL,
+    genero VARCHAR(255) NOT NULL,
+    anio_publicacion INT NOT NULL,
+    prestado BOOLEAN DEFAULT FALSE
+);
